@@ -1,0 +1,91 @@
+/* =========================
+   Global App Styling
+   ========================= */
+
+/* Whole page default styling */
+body {
+	font-family: Arial, sans-serif; /* Clean readable font */
+	background-color: #111;        /* Dark theme background */
+	color: #fff;                   /* Default text color white */
+	margin: 0;                     /* Remove default margin */
+	padding: 0;                    /* Remove default padding */
+}
+
+/* =========================
+   Navbar Styling
+   ========================= */
+
+/* Main navbar container */
+.navbar {
+	background: #222;              /* Slightly lighter dark background */
+	display: flex;                 /* Horizontal layout */
+	align-items: center;           /* Vertical center alignment */
+	gap: 3rem;                     /* Space between links */
+	padding: 1rem 2rem;            /* Inner spacing */
+}
+
+/* Navbar links styling */
+.navbar a {
+	color: #fff;                   /* White text */
+	text-decoration: none;         /* Remove underline */
+}
+
+/* Logo styling inside navbar */
+.logo {
+	color: #fff;                   /* Keep logo text white */
+}
+
+/* =========================
+   Home Page Styling
+   ========================= */
+
+/* Search form container */
+.home form {
+	display: flex;                 /* Align input and button in row */
+	justify-content: center;       /* Center horizontally */
+	margin: 1rem;                 /* Outer spacing */
+}
+
+/* Search input field */
+.searchInput {
+	padding: 10px;                /* Inner spacing for better UX */
+}
+
+/* =========================
+   Movie List Styling
+   ========================= */
+
+/* Container for all movie cards */
+.movie-list {
+	display: flex;                 /* Flex layout */
+	flex-wrap: wrap;              /* Wrap cards to next line */
+	justify-content: center;       /* Center items */
+	gap: 1rem;                    /* Space between cards */
+}
+
+/* =========================
+   Movie Card Styling
+   ========================= */
+
+/* Individual movie card */
+.movie-card {
+	background: #222;              /* Card background */
+	padding: 1rem;                /* Inner spacing */
+	border-radius: 8px;           /* Rounded corners */
+	width: 200px;                 /* Fixed width */
+	text-align: center;           /* Center content */
+}
+
+/* Movie poster image */
+.movie-card img {
+	width: 100%;                  /* Full card width */
+}
+
+/* Movie details link */
+.movie-card a {
+	color: #fff;                  /* White link color */
+}
+.movie-card:hover {
+	transform: scale(1.05);
+	transition: 0.3s;
+}
